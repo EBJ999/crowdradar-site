@@ -99,6 +99,47 @@ background:repeating-radial-gradient(circle,transparent 0 58px,rgba(143,183,255,
 @media(max-width:820px){.chiffres{grid-template-columns:repeat(2,1fr)}.grille{grid-template-columns:1fr}.radar{display:none}section{padding:40px 0}}
 @media(max-width:420px){.top .btn.small span{display:none}.hero{padding:32px 0 24px}.cta .btn{flex:1 1 100%}.chiffres b{font-size:1.5rem}.chiffres li{padding:14px}.profil{padding:20px}}
 h1,h2,h3,.logo,.btn{font-family:Montserrat,"Open Sans",sans-serif;letter-spacing:-.01em}
+
+/* ---- style éditorial : bandeau nuit, contenu sur fond clair, pas de cartes ---- */
+body{background:#fff;color:#33405A}
+header,.hero{background:var(--nuit);color:var(--texte)}
+header{position:relative}
+.hero{padding:64px 0 72px}
+.hero h1{font-weight:700;font-size:clamp(2.1rem,5.4vw,3.6rem);letter-spacing:-.02em}
+.btn{border-radius:6px;font-weight:600}.btn:hover{transform:none}
+.btn.sec{color:#fff;border:1px solid rgba(255,255,255,.6)}
+.radar{display:none}
+.chiffres{gap:40px;margin-top:56px}
+.chiffres li{background:none;border:0;border-radius:0;padding:0}
+.chiffres b{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(2.2rem,4.5vw,3rem);color:#fff;padding-bottom:12px;margin-bottom:12px;border-bottom:2px solid var(--jaune);max-width:170px}
+.chiffres span{color:var(--texte);font-weight:600;font-size:.95rem}
+section{padding:80px 0}
+h2{color:var(--nuit);font-weight:500;font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.01em}
+.sous{color:#5B6782;font-size:1.05rem;margin-bottom:44px}
+a{color:#B07A00}
+.grille{gap:48px}
+.profil{background:none;border:0;border-radius:0;padding:24px 0 0;border-top:2px solid var(--nuit)}
+.profil .ico{box-shadow:none;width:auto;height:auto;margin:0 0 14px;display:block}
+.profil .ico svg{stroke:#C98F00}
+.profil h3,.etapes h3{color:var(--nuit);font-weight:700}
+.profil li::marker{color:#C98F00}
+#methode{background:#F4F6FA}
+.etapes li{border-left:0;border-top:2px solid var(--jaune);padding:20px 0 0}
+.etapes h3::before{color:#C98F00}
+.faq details{background:none;border:0;border-bottom:1px solid #D9DEE8;border-radius:0;margin:0}
+.faq summary{color:var(--nuit);padding:22px 40px 22px 0;font-size:1.05rem}
+.faq summary::after{right:0;color:#C98F00}
+.faq details p{padding:0 0 22px}
+.final{background:var(--nuit);border:0;border-radius:0;color:var(--texte);padding:64px 24px}
+.final h2{color:#fff}
+footer{background:var(--nuit);border-top:0;margin-top:0;color:var(--doux);padding:32px 0 44px}
+footer a{color:var(--jaune)}
+:focus-visible{border-radius:2px}
+header.top,.hero,footer,.final{box-shadow:0 0 0 100vmax var(--nuit);clip-path:inset(0 -100vmax)}
+#methode{box-shadow:0 0 0 100vmax #F4F6FA;clip-path:inset(0 -100vmax)}
+.final{margin-bottom:0}section:has(.final){padding-bottom:0}
+html{background:var(--nuit)}body{overflow-x:hidden}
+@media(max-width:820px){section{padding:56px 0}.grille{gap:32px}.chiffres{gap:28px}}
 </style>
 </head>
 <body>
@@ -111,8 +152,8 @@ h1,h2,h3,.logo,.btn{font-family:Montserrat,"Open Sans",sans-serif;letter-spacing
 
 <main id="contenu">
 <section class="hero" aria-labelledby="titre">
-  <div class="radar" aria-hidden="true"></div>
-  <p class="kicker">Radar européen du crowdfunding · ECSP</p>
+  
+  
   <h1 id="titre">Les <span>245 plateformes de crowdfunding agréées</span> en Europe, sur un seul écran.</h1>
   <p class="lead">Leur prestataire de paiement, leurs volumes et les projets qui cherchent un financement, dans 23 pays de l'UE. Choisissez votre profil : CrowdRadar vous montre ce qui compte pour vous.</p>
   <div class="cta">
@@ -132,15 +173,15 @@ h1,h2,h3,.logo,.btn{font-family:Montserrat,"Open Sans",sans-serif;letter-spacing
   <h2 id="t-profils">Trois parcours, un seul radar</h2>
   <p class="sous">Choisissez votre point de vue : l'interface s'adapte à votre métier.</p>
   <div class="grille">
-    <article class="profil"><div class="num" aria-hidden="true">01</div><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
+    <article class="profil"><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
       <h3>Financer mon projet</h3>
       <p>Porteurs de projet : trouvez les plateformes agréées adaptées à votre secteur, votre pays et votre taille.</p>
       <ul><li>Plateformes classées selon votre projet</li><li>Volumes par plateforme</li><li>Fiche projet visible par les plateformes</li></ul></article>
-    <article class="profil"><div class="num" aria-hidden="true">02</div><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1"/></svg></div>
+    <article class="profil"><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1"/></svg></div>
       <h3>Piloter ma plateforme</h3>
       <p>Plateformes de crowdfunding : situez-vous face au marché et repérez les projets à financer.</p>
       <ul><li>Comparaison par secteur et par pays</li><li>Projets à financer, chaque semaine</li><li>Vos chiffres clés, déclarés par vous</li></ul></article>
-    <article class="profil"><div class="num" aria-hidden="true">03</div><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/></svg></div>
+    <article class="profil"><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/></svg></div>
       <h3>Équiper les plateformes</h3>
       <p>Prestataires de paiement : identifiez les plateformes et leur prestataire actuel, à partir de sources publiques.</p>
       <ul><li>Prestataire de chaque plateforme</li><li>Secteurs et pays couverts</li><li>Plateformes proches de vos clients</li></ul></article>
