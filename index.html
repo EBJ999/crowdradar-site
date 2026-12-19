@@ -39,7 +39,7 @@
 {"@type":"Question","name":"CrowdRadar est-il lié à une plateforme ou à un prestataire de paiement ?","acceptedAnswer":{"@type":"Answer","text":"Non. CrowdRadar est un projet indépendant, sans lien commercial avec les plateformes ni avec les prestataires de paiement présentés. Il ne constitue pas un conseil en investissement."}}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--nuit:#0E1B33;--carte:#14264A;--bord:#2E4370;--jaune:#F5B82E;--texte:#DCE3F0;--doux:#A3B0CB}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -96,9 +96,15 @@ footer p{margin:0 0 6px}
 background:repeating-radial-gradient(circle,transparent 0 58px,rgba(143,183,255,.25) 59px 60px);pointer-events:none}
 .radar::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(245,184,46,.45),transparent 25%);animation:tour 6s linear infinite}
 @keyframes tour{to{transform:rotate(1turn)}}
-@media(max-width:820px){.chiffres{grid-template-columns:repeat(2,1fr)}.grille{grid-template-columns:1fr}.radar{display:none}section{padding:40px 0}}
+@media(max-width:820px){.chiffres{grid-template-columns:repeat(2,1fr)}.grille{grid-template-columns:1fr}.radar{display:block;position:absolute;right:-40px;top:70px;width:420px;height:420px;border-radius:50%;opacity:1;pointer-events:none;
+background:repeating-radial-gradient(circle,transparent 0 51px,rgba(163,176,203,.28) 52px 53px);border:1px solid rgba(163,176,203,.28)}
+.radar::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(163,176,203,.2),rgba(163,176,203,.2)) center/1px 100% no-repeat,linear-gradient(rgba(163,176,203,.2),rgba(163,176,203,.2)) center/100% 1px no-repeat;border-radius:50%}
+.radar::after{background:conic-gradient(from 0deg,rgba(245,184,46,.55),rgba(245,184,46,0) 70deg,transparent 360deg)}
+.radar i{position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px;border-radius:50%;background:var(--jaune);box-shadow:0 0 0 6px rgba(245,184,46,.25)}
+.hero>*:not(.radar){position:relative;z-index:1}section{padding:40px 0}}
 @media(max-width:420px){.top .btn.small span{display:none}.hero{padding:32px 0 24px}.cta .btn{flex:1 1 100%}.chiffres b{font-size:1.5rem}.chiffres li{padding:14px}.profil{padding:20px}}
-h1,h2,h3,.logo,.btn{font-family:Montserrat,"Open Sans",sans-serif;letter-spacing:-.01em}
+h1,h2,h3,.logo,.btn{font-family:Jost,Montserrat,"Open Sans",sans-serif;letter-spacing:-.01em}
+h1{font-weight:600}
 
 /* ---- style éditorial : bandeau nuit, contenu sur fond clair, pas de cartes ---- */
 body{background:#fff;color:#33405A}
@@ -152,6 +158,7 @@ html{background:var(--nuit)}body{overflow-x:hidden}
 
 <main id="contenu">
 <section class="hero" aria-labelledby="titre">
+<div class="radar" aria-hidden="true"><i></i></div>
   
   
   <h1 id="titre">Les <span>245 plateformes de crowdfunding agréées</span> en Europe, sur un seul écran.</h1>
