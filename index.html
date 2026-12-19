@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrowdRadar · Les 245 plateformes de crowdfunding agréées en Europe (ECSP)</title>
+<meta name="description" content="CrowdRadar cartographie les 245 plateformes de crowdfunding agréées ECSP en Europe, leur prestataire de paiement, leurs montants collectés et les projets à financer. Gratuit, sources publiques, mis à jour chaque semaine.">
+<meta name="keywords" content="crowdfunding, financement participatif, ECSP, PSFP, plateformes agréées, ESMA, prestataire de paiement, PSP, crowdfunding immobilier, crowdfunding énergie">
+<link rel="canonical" href="https://www.crowdradar.fr/">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta property="og:title" content="CrowdRadar · Le radar du crowdfunding européen">
+<meta property="og:description" content="Les 245 plateformes agréées ECSP, leur prestataire de paiement et les projets à financer, sur un seul écran.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.crowdradar.fr/">
+<meta property="og:image" content="https://www.crowdradar.fr/logo.svg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"CrowdRadar","url":"https://www.crowdradar.fr/",
+"applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":["fr","en"],
+"description":"Cartographie des 245 plateformes de crowdfunding agréées ECSP en Europe, de leurs prestataires de paiement et des projets à financer.",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+</script>
+<style>
+:root{--nuit:#0E1B33;--carte:#14264A;--bord:#2E4370;--jaune:#F5B82E;--texte:#D5DDEC;--doux:#8C9AB8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--nuit);color:var(--texte);line-height:1.55}
+a{color:var(--jaune)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:1.2rem;text-decoration:none}
+.logo img{width:34px;height:34px}.logo em{color:var(--jaune);font-style:normal}
+.btn{display:inline-block;background:var(--jaune);color:var(--nuit);font-weight:700;padding:12px 22px;border-radius:12px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.sec{background:transparent;color:#fff;border:1px solid var(--bord)}
+header.hero{padding:70px 0 50px;position:relative;overflow:hidden}
+.kicker{font-family:ui-monospace,Menlo,monospace;letter-spacing:.14em;font-size:.78rem;color:var(--doux);text-transform:uppercase}
+h1{color:#fff;font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:14px 0 18px;max-width:780px}
+h1 span{color:var(--jaune)}
+.lead{font-size:1.15rem;max-width:680px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:48px 0 10px}
+.chiffres div{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:18px}
+.chiffres b{display:block;color:#fff;font-size:1.9rem;font-family:ui-monospace,Menlo,monospace}
+.chiffres span{font-size:.85rem;color:var(--doux)}
+section{padding:56px 0}
+h2{color:#fff;font-size:1.8rem;margin:0 0 8px}
+.sous{color:var(--doux);margin:0 0 28px}
+.profils{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.profil{background:var(--carte);border:1px solid var(--bord);border-radius:18px;padding:26px}
+.profil .num{font-family:ui-monospace,Menlo,monospace;color:var(--doux);font-size:.8rem}
+.profil .ico{width:52px;height:52px;border-radius:14px;box-shadow:inset 0 0 0 2px var(--jaune);display:grid;place-items:center;margin:10px 0 14px;font-size:1.5rem}
+.profil h3{color:#fff;margin:0 0 8px;font-size:1.35rem}
+.profil ul{padding-left:18px;margin:12px 0 0}.profil li{margin:4px 0}
+.methode{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.methode div{border-left:3px solid var(--jaune);padding:4px 0 4px 16px}
+.methode h4{color:#fff;margin:0 0 6px}
+.final{text-align:center;background:linear-gradient(135deg,#1B2E55,#14264A);border:1px solid var(--bord);border-radius:22px;padding:48px 24px}
+footer{color:var(--doux);font-size:.85rem;padding:36px 0 50px;border-top:1px solid var(--bord);margin-top:40px}
+.radar{position:absolute;right:-120px;top:40px;width:460px;height:460px;border-radius:50%;opacity:.35;
+background:repeating-radial-gradient(circle,transparent 0 58px,rgba(143,183,255,.25) 59px 60px);pointer-events:none}
+.radar::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(245,184,46,.45),transparent 25%);animation:tour 6s linear infinite}
+@keyframes tour{to{transform:rotate(1turn)}}
+@media(max-width:820px){.chiffres{grid-template-columns:repeat(2,1fr)}.profils,.methode{grid-template-columns:1fr}.radar{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="logo" href="/"><img src="logo.svg" alt=""><span>Crowd<em>Radar</em></span></a>
+  <a class="btn" href="https://crowdradar.streamlit.app/">Ouvrir l'outil →</a>
+</nav>
+
+<header class="hero">
+  <div class="radar" aria-hidden="true"></div>
+  <div class="kicker">Radar européen du crowdfunding · ECSP</div>
+  <h1>Toutes les <span>plateformes de crowdfunding agréées</span> en Europe, sur un seul écran.</h1>
+  <p class="lead">Les 245 plateformes agréées par l'ESMA au titre du règlement ECSP, leur prestataire de paiement,
+  leurs montants collectés et les projets qui cherchent un financement. Dites qui vous êtes : CrowdRadar vous montre ce qui compte pour vous.</p>
+  <div class="cta">
+    <a class="btn" href="https://crowdradar.streamlit.app/">Accéder gratuitement →</a>
+    <a class="btn sec" href="#profils">Pour qui ?</a>
+  </div>
+  <div class="chiffres">
+    <div><b>245</b><span>plateformes agréées ECSP</span></div>
+    <div><b>23</b><span>pays de l'UE</span></div>
+    <div><b>268</b><span>projets solaires à financer</span></div>
+    <div><b>1×/sem.</b><span>mise à jour des données</span></div>
+  </div>
+</header>
+
+<section id="profils">
+  <h2>Trois parcours, un seul radar</h2>
+  <p class="sous">Choisissez votre point de vue : l'interface s'adapte à votre métier.</p>
+  <div class="profils">
+    <article class="profil"><div class="num">01</div><div class="ico">📈</div>
+      <h3>Financer mon projet</h3>
+      <p>Porteurs de projet (immobilier, énergie, PME) : trouvez les plateformes agréées qui correspondent à votre secteur, votre pays et votre taille.</p>
+      <ul><li>Score d'adéquation sur 5 critères</li><li>Volumes collectés par plateforme</li><li>Fiche projet visible par les plateformes</li></ul></article>
+    <article class="profil"><div class="num">02</div><div class="ico">🎯</div>
+      <h3>Piloter ma plateforme</h3>
+      <p>Plateformes de crowdfunding : comparez-vous à vos concurrents et repérez les projets qui cherchent un financement.</p>
+      <ul><li>Benchmark par secteur et par pays</li><li>Projets à financer, mis à jour chaque semaine</li><li>Vos chiffres clés, déclarés par vous</li></ul></article>
+    <article class="profil"><div class="num">03</div><div class="ico">💳</div>
+      <h3>Équiper les plateformes</h3>
+      <p>Prestataires de paiement : identifiez les plateformes à accompagner et leur prestataire actuel, à partir de sources publiques.</p>
+      <ul><li>Prestataire actuel de chaque plateforme</li><li>Vos secteurs forts et vos concurrents</li><li>Plateformes qui ressemblent à vos clients</li></ul></article>
+  </div>
+</section>
+
+<section>
+  <h2>Des données publiques, sourcées et vérifiées</h2>
+  <p class="sous">Chaque chiffre affiché a une source. Aucune estimation.</p>
+  <div class="methode">
+    <div><h4>Registre officiel</h4><p>Le registre ESMA des prestataires de services de financement participatif (ECSP), actualisé automatiquement.</p></div>
+    <div><h4>Montants collectés</h4><p>Cumuls et collectes annuelles relevés sur les sources publiques et les sites des plateformes, avec date et lien.</p></div>
+    <div><h4>Veille hebdomadaire</h4><p>Nouveaux agréments, levées, régulation : une veille du marché européen chaque semaine, en 23 langues.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="final">
+    <h2>Prêt à voir le marché d'un coup d'œil ?</h2>
+    <p class="sous">Gratuit · accès avec une adresse professionnelle · disponible en 23 langues</p>
+    <a class="btn" href="https://crowdradar.streamlit.app/">Ouvrir CrowdRadar →</a>
+  </div>
+</section>
+
+<footer>
+  CrowdRadar · projet indépendant, sans lien avec les prestataires de paiement cités · données publiques (ESMA, CRE, sites des plateformes).
+</footer>
+</div>
+</body>
+</html>
