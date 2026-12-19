@@ -7,22 +7,51 @@
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#0E1B33">
 <link rel="canonical" href="https://www.crowdradar.fr/">
-<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&display=swap" rel="stylesheet">
 <style>
 html,body{margin:0;height:100%;background:#0E1B33;overflow:hidden}
-iframe{position:fixed;top:0;left:0;width:100%;height:calc(100% + 42px);border:0}
-.attente{position:fixed;inset:0;display:grid;place-items:center;color:#D5DDEC;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:center}
-.attente a{color:#F5B82E}
+iframe{position:fixed;top:0;left:0;width:100%;height:calc(100% + 42px);border:0;opacity:0;transition:opacity .6s}
+iframe.pret{opacity:1}
+.intro{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;color:#DCE3F0;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;transition:opacity .6s;z-index:2}
+.intro.fini{opacity:0;pointer-events:none}
+.scope{width:min(46vw,220px);height:min(46vw,220px);position:relative}
+.scope svg{width:100%;height:100%;overflow:visible}
+.bal{transform-origin:100px 100px;animation:tour 2.4s linear infinite}
+@keyframes tour{to{transform:rotate(1turn)}}
+.pt{opacity:0;animation:bip 2.4s infinite}
+@keyframes bip{0%,100%{opacity:0}40%{opacity:1}70%{opacity:.2}}
+.titre{font-family:Jost,Montserrat,sans-serif;font-weight:700;font-size:clamp(2.4rem,8vw,4.6rem);letter-spacing:-.02em;color:#fff;margin:0;
+opacity:0;transform:translateY(12px);animation:monte .8s .2s forwards}
+.titre em{font-style:normal;color:#F5B82E}
+@keyframes monte{to{opacity:1;transform:none}}
+.aide{font-size:.9rem;color:#A3B0CB;margin:0;opacity:0;transition:opacity .6s}
+.aide.vue{opacity:1}.aide a{color:#F5B82E}
+@media(prefers-reduced-motion:reduce){.bal,.pt,.titre{animation:none;opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="attente"><div><img src="../logo.svg" width="56" height="56" alt=""><p>Chargement de CrowdRadar…</p>
-<p style="font-size:.85rem;opacity:.7">Rien ne s'affiche ? <a href="https://crowdradar.streamlit.app/">Ouvrir l'outil directement</a></p></div></div>
-<iframe src="https://crowdradar.streamlit.app/?embed=true" title="CrowdRadar"
- allow="clipboard-write; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<div class="intro" id="intro" role="status" aria-label="Chargement de CrowdRadar">
+ <div class="scope"><svg viewBox="0 0 200 200" aria-hidden="true">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5B82E" stop-opacity="0"/><stop offset="1" stop-color="#F5B82E" stop-opacity=".6"/></linearGradient></defs>
+  <g fill="none" stroke="#A3B0CB" stroke-opacity=".35"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="66"/><circle cx="100" cy="100" r="36"/><path d="M100 4v192M4 100h192"/></g>
+  <g class="bal"><path d="M100 100L100 4A96 96 0 0 1 168 32Z" fill="url(#g)"/></g>
+  <g fill="#F5B82E"><circle cx="100" cy="100" r="5"/><circle class="pt" cx="140" cy="60" r="4"/><circle class="pt" cx="60" cy="130" r="4" style="animation-delay:.8s"/><circle class="pt" cx="150" cy="135" r="4" style="animation-delay:1.6s"/></g>
+ </svg></div>
+ <p class="titre">Crowd<em>Radar</em></p>
+ <p class="aide" id="aide">Un instant, le radar démarre… <a href="https://crowdradar.streamlit.app/">Ouvrir l'outil directement</a></p>
+</div>
+<iframe id="outil" src="https://crowdradar.streamlit.app/?embed=true" title="CrowdRadar" allow="clipboard-write; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 <script>
+var f=document.getElementById("outil"),i=document.getElementById("intro");
 var p=new URLSearchParams(location.search).get("p");
-if(p){document.querySelector("iframe").src="https://crowdradar.streamlit.app/?embed=true&p="+encodeURIComponent(p);}
+if(p){f.src="https://crowdradar.streamlit.app/?embed=true&p="+encodeURIComponent(p);}
+var t0=Date.now();
+f.addEventListener("load",function(){var w=Math.max(0,2600-(Date.now()-t0));setTimeout(function(){f.classList.add("pret");i.classList.add("fini");},w+2500);});
+setTimeout(function(){document.getElementById("aide").classList.add("vue");},9000);
+setTimeout(function(){f.classList.add("pret");i.classList.add("fini");},40000);
 </script>
 </body>
 </html>
