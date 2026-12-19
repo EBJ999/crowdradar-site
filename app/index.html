@@ -19,5 +19,9 @@ iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
 <p style="font-size:.85rem;opacity:.7">Rien ne s'affiche ? <a href="https://crowdradar.streamlit.app/">Ouvrir l'outil directement</a></p></div></div>
 <iframe src="https://crowdradar.streamlit.app/?embed=true" title="CrowdRadar"
  allow="clipboard-write; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<script>
+var p=new URLSearchParams(location.search).get("p");
+if(p){document.querySelector("iframe").src="https://crowdradar.streamlit.app/?embed=true&p="+encodeURIComponent(p);}
+</script>
 </body>
 </html>
