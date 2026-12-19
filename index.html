@@ -115,6 +115,8 @@ header{position:relative}
 .btn{border-radius:6px;font-weight:600}.btn:hover{transform:none}
 .btn.sec{color:#fff;border:1px solid rgba(255,255,255,.6)}
 .scope{position:absolute;right:0;top:60px;width:400px;height:400px;pointer-events:none}
+.scope .tuile{position:absolute;width:40px;height:40px;margin:-20px;padding:6px;background:#fff;border-radius:10px;box-shadow:0 0 0 2px rgba(245,184,46,.85),0 6px 14px rgba(0,0,0,.35);animation:bip 5s ease-in-out infinite}
+@keyframes bip{0%,100%{opacity:.55}50%{opacity:1}}
 .scope .bal{transform-origin:200px 200px;animation:tour 5s linear infinite}
 .hero>*:not(.scope){position:relative;z-index:1}
 @media(max-width:980px){.scope{opacity:.25;right:-140px}}@media(max-width:600px){.scope{display:none}}
@@ -161,12 +163,12 @@ html{background:var(--nuit)}body{overflow-x:hidden}
 
 <main id="contenu">
 <section class="hero" aria-labelledby="titre">
-<svg class="scope" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+<div class="scope" aria-hidden="true"><svg viewBox="0 0 400 400" focusable="false" style="width:100%;height:100%">
 <defs><linearGradient id="bal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5B82E" stop-opacity="0"/><stop offset="1" stop-color="#F5B82E" stop-opacity=".55"/></linearGradient></defs>
 <g fill="none" stroke="#A3B0CB" stroke-opacity=".35"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="140"/><circle cx="200" cy="200" r="90"/><circle cx="200" cy="200" r="40"/><path d="M200 10v380M10 200h380"/></g>
 <g class="bal"><path d="M200 200L200 10A190 190 0 0 1 334.4 65.6Z" fill="url(#bal)"/></g>
-<g fill="#F5B82E"><circle cx="200" cy="200" r="6"/><circle cx="268" cy="118" r="5" opacity=".9"/><circle cx="120" cy="250" r="4" opacity=".7"/><circle cx="300" cy="260" r="5" opacity=".8"/><circle cx="160" cy="120" r="3.5" opacity=".6"/><circle cx="235" cy="320" r="4" opacity=".7"/></g>
-</svg>
+<g fill="#F5B82E"><circle cx="200" cy="200" r="6"/></g>
+</svg><img class="tuile" src="/logos/1.png" alt="" title="ENERFIP" style="left:68%;top:30%;animation-delay:0.0s" width="32" height="32"><img class="tuile" src="/logos/2.png" alt="" title="Homunity" style="left:30%;top:40%;animation-delay:0.6s" width="32" height="32"><img class="tuile" src="/logos/3.png" alt="" title="Crowdrealestate" style="left:75%;top:62%;animation-delay:1.2s" width="32" height="32"><img class="tuile" src="/logos/4.png" alt="" title="Geldvoorelkaar.nl" style="left:40%;top:78%;animation-delay:1.8s" width="32" height="32"><img class="tuile" src="/logos/5.png" alt="" title="Raizers" style="left:20%;top:58%;animation-delay:2.4s" width="32" height="32"><img class="tuile" src="/logos/6.png" alt="" title="Bienprêter" style="left:58%;top:16%;animation-delay:3.0s" width="32" height="32"><img class="tuile" src="/logos/7.png" alt="" title="Lendopolis" style="left:86%;top:44%;animation-delay:3.6s" width="32" height="32"><img class="tuile" src="/logos/8.png" alt="" title="Profitus" style="left:55%;top:86%;animation-delay:4.2s" width="32" height="32"></div>
   
   
   <h1 id="titre">Les <span>245 plateformes de crowdfunding agréées</span> en Europe, sur un seul écran.</h1>
