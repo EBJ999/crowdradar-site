@@ -10,3 +10,4 @@ table{width:100%;border-collapse:collapse;margin:24px 0}th,td{text-align:left;ve
 .vide{color:#6B7690}.pays{list-style:none;padding:0;columns:3 200px}.pays li{padding:5px 0}.pays span{color:#6B7690}
 footer{padding:28px 0;font-size:.88rem}footer p{margin:0 0 6px}footer a{color:var(--jaune)}
 @media(max-width:600px){th,td{font-size:.88rem;padding-right:8px}}
+.invite{background:#F4F6FA;border-left:3px solid var(--jaune);padding:16px 18px}.invite .btn{display:inline-block;margin-top:8px}
