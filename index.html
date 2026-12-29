@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CrowdRadar · Les plateformes de crowdfunding agréées ECSP en Europe</title>
 <meta name="description" content="Outil gratuit et indépendant : les plateformes de crowdfunding agréées ECSP dans 23 pays de l'UE, leur prestataire de paiement, leurs volumes et les projets à financer. Données publiques ESMA, mises à jour chaque semaine.">
-<meta name="theme-color" content="#0E1B33">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://www.crowdradar.fr/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
@@ -29,7 +29,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://www.crowdradar.fr/#site","name":"CrowdRadar","url":"https://www.crowdradar.fr/","inLanguage":"fr"},
 {"@type":"WebApplication","name":"CrowdRadar","url":"https://www.crowdradar.fr/app/","applicationCategory":"FinanceApplication","operatingSystem":"Web","isAccessibleForFree":true,
-"description":"Cartographie des plateformes de crowdfunding agréées ECSP dans 23 pays de l'UE, de leur prestataire de paiement, de leurs volumes et des projets à financer, en 23 langues.",
+"description":"Cartographie des plateformes de crowdfunding agréées ECSP dans 23 pays de l'UE, de leur prestataire de paiement, de leurs volumes et des projets à financer, en 24 langues.",
 "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}
 </script>
 <script type="application/ld+json">
@@ -37,216 +37,129 @@
 {"@type":"Question","name":"CrowdRadar est-il gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui. CrowdRadar est un outil gratuit et indépendant, accessible depuis un navigateur, sans installation."}},
 {"@type":"Question","name":"D'où viennent les données ?","acceptedAnswer":{"@type":"Answer","text":"La liste des plateformes provient du registre public de l'ESMA des prestataires agréés au titre du règlement européen ECSP. Les volumes et les projets sont relevés sur des sources publiques, avec leur date et leur lien."}},
 {"@type":"Question","name":"À quelle fréquence les données sont-elles mises à jour ?","acceptedAnswer":{"@type":"Answer","text":"Les données sont rafraîchies chaque semaine."}},
-{"@type":"Question","name":"Quels pays et quelles langues sont couverts ?","acceptedAnswer":{"@type":"Answer","text":"Au 21 décembre 2026, CrowdRadar couvre les 242 plateformes dont l'agrément ECSP est actif, réparties dans 23 pays de l'Union européenne, et l'interface est disponible en 23 langues."}},
+{"@type":"Question","name":"Quels pays et quelles langues sont couverts ?","acceptedAnswer":{"@type":"Answer","text":"Au 21 décembre 2026, CrowdRadar couvre les 242 plateformes dont l'agrément ECSP est actif, réparties dans 23 pays de l'Union européenne, et l'interface est disponible en 24 langues."}},
 {"@type":"Question","name":"CrowdRadar est-il lié à une plateforme ou à un prestataire de paiement ?","acceptedAnswer":{"@type":"Answer","text":"Non. CrowdRadar est un projet indépendant, sans lien commercial avec les plateformes ni avec les prestataires de paiement présentés. Il ne constitue pas un conseil en investissement."}}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--nuit:#0E1B33;--carte:#14264A;--bord:#2E4370;--jaune:#F5B82E;--texte:#DCE3F0;--doux:#A3B0CB}
-*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{margin:0;font-family:"Open Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--nuit);color:var(--texte);line-height:1.6;font-size:1rem}
-a{color:var(--jaune)}
-:focus-visible{outline:3px solid var(--jaune);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--jaune);color:var(--nuit);padding:8px 14px;border-radius:8px;font-weight:700;z-index:10}
-.skip:focus{left:8px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
-.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:1.2rem;text-decoration:none}
-.logo img{width:34px;height:34px}.logo em{color:var(--jaune);font-style:normal}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--jaune);color:var(--nuit);font-weight:700;padding:12px 22px;border-radius:12px;text-decoration:none;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-2px);background:#FFC94D}
-.btn.sec{background:transparent;color:#fff;border:1px solid var(--bord)}.btn.sec:hover{border-color:var(--jaune)}
-.btn.small{padding:8px 16px;font-size:.95rem}
-.hero{padding:56px 0 40px;position:relative;overflow:hidden}
-.kicker{font-family:Montserrat,sans-serif;letter-spacing:.12em;font-size:.78rem;color:var(--doux);text-transform:uppercase;margin:0}
-h1{color:#fff;font-size:clamp(2rem,5.2vw,3.3rem);line-height:1.12;margin:14px 0 18px;max-width:780px;letter-spacing:-.01em}
-h1 span{color:var(--jaune)}
-.lead{font-size:clamp(1.05rem,2vw,1.2rem);max-width:660px;margin:0}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.note{font-size:.88rem;color:var(--doux);margin:14px 0 0}
-.chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px 0 0;padding:0;list-style:none}
-.chiffres li{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:18px}
-.chiffres b{display:block;color:#fff;font-size:1.8rem;font-family:Montserrat,sans-serif;line-height:1.2}
-.chiffres span{font-size:.88rem;color:var(--doux)}
-section{padding:56px 0}
-h2{color:#fff;font-size:clamp(1.5rem,3.4vw,1.9rem);line-height:1.2;margin:0 0 8px}
-.sous{color:var(--doux);margin:0 0 28px}
-.grille{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.profil{background:var(--carte);border:1px solid var(--bord);border-radius:18px;padding:26px}
-.profil .num{font-family:Montserrat,sans-serif;color:var(--doux);font-size:.8rem}
-.ico{width:52px;height:52px;border-radius:14px;box-shadow:inset 0 0 0 2px var(--jaune);display:grid;place-items:center;margin:10px 0 14px}
-.profil h3{color:#fff;margin:0 0 8px;font-size:1.3rem}
-.profil p{margin:0}
-.profil ul{padding-left:18px;margin:12px 0 0}.profil li{margin:4px 0}
-.etapes{counter-reset:e;list-style:none;padding:0;margin:0}
-.etapes li{border-left:3px solid var(--jaune);padding:2px 0 2px 16px}
-.etapes h3{color:#fff;margin:0 0 6px;font-size:1.1rem}
-.etapes h3::before{counter-increment:e;content:counter(e) ". ";color:var(--jaune)}
-.etapes p{margin:0}
-.faq details{background:var(--carte);border:1px solid var(--bord);border-radius:14px;margin:0 0 10px}
-.faq summary{cursor:pointer;color:#fff;font-weight:600;padding:16px 44px 16px 18px;list-style:none;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:18px;top:12px;color:var(--jaune);font-size:1.4rem;line-height:1.2}
-.faq details[open] summary::after{content:"–"}
-.faq details p{margin:0;padding:0 18px 18px}
-.final{text-align:center;background:linear-gradient(135deg,#1B2E55,#14264A);border:1px solid var(--bord);border-radius:22px;padding:44px 22px}
-footer{color:var(--doux);font-size:.88rem;padding:32px 0 44px;border-top:1px solid var(--bord);margin-top:24px}
-footer p{margin:0 0 6px}
-.radar{position:absolute;right:-120px;top:40px;width:460px;height:460px;border-radius:50%;opacity:.35;
-background:repeating-radial-gradient(circle,transparent 0 58px,rgba(143,183,255,.25) 59px 60px);pointer-events:none}
-.radar::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(245,184,46,.45),transparent 25%);animation:tour 6s linear infinite}
-@keyframes tour{to{transform:rotate(1turn)}}
-@media(max-width:820px){.chiffres{grid-template-columns:repeat(2,1fr)}.grille{grid-template-columns:1fr}.radar{display:block;position:absolute;right:-40px;top:70px;width:420px;height:420px;border-radius:50%;opacity:1;pointer-events:none;
-background:repeating-radial-gradient(circle,transparent 0 51px,rgba(163,176,203,.28) 52px 53px);border:1px solid rgba(163,176,203,.28)}
-.radar::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(163,176,203,.2),rgba(163,176,203,.2)) center/1px 100% no-repeat,linear-gradient(rgba(163,176,203,.2),rgba(163,176,203,.2)) center/100% 1px no-repeat;border-radius:50%}
-.radar::after{background:conic-gradient(from 0deg,rgba(245,184,46,.55),rgba(245,184,46,0) 70deg,transparent 360deg)}
-.radar i{position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px;border-radius:50%;background:var(--jaune);box-shadow:0 0 0 6px rgba(245,184,46,.25)}
-.hero>*:not(.radar){position:relative;z-index:1}section{padding:40px 0}}
-@media(max-width:420px){.top .btn.small span{display:none}.hero{padding:32px 0 24px}.cta .btn{flex:1 1 100%}.chiffres b{font-size:1.5rem}.chiffres li{padding:14px}.profil{padding:20px}}
-h1,h2,h3,.logo,.btn{font-family:Jost,Montserrat,"Open Sans",sans-serif;letter-spacing:-.01em}
-h1{font-weight:600}
-
-/* ---- style éditorial : bandeau nuit, contenu sur fond clair, pas de cartes ---- */
-body{background:#fff;color:#33405A}
-header,.hero{background:var(--nuit);color:var(--texte)}
-header{position:relative}
-.hero{padding:64px 0 72px}
-.hero h1{font-weight:700;font-size:clamp(2.1rem,5.4vw,3.6rem);letter-spacing:-.02em}
-.btn{border-radius:6px;font-weight:600}.btn:hover{transform:none}
-.btn.sec{color:#fff;border:1px solid rgba(255,255,255,.6)}
-.scope{position:absolute;right:0;top:60px;width:400px;height:400px;pointer-events:none}
-.hero .mention{position:absolute;right:0;top:470px;width:400px;text-align:center;font-size:.72rem;color:var(--doux);margin:0}
-@media(max-width:980px){.hero .mention{display:none}}
-.marques{font-size:.8rem}
-.scope .tuile{position:absolute;width:40px;height:40px;margin:-20px;padding:6px;background:#fff;border-radius:10px;box-shadow:0 0 0 2px rgba(245,184,46,.85),0 6px 14px rgba(0,0,0,.35);animation:bip 5s ease-in-out infinite}
-.scope .tuile.psp{border-radius:50%;box-shadow:0 0 0 2px rgba(163,176,203,.9),0 6px 14px rgba(0,0,0,.35)}
-@keyframes bip{0%,100%{opacity:.55}50%{opacity:1}}
-.scope .bal{transform-origin:200px 200px;animation:tour 5s linear infinite}
-.hero>*:not(.scope){position:relative;z-index:1}
-@media(max-width:980px){.scope{opacity:.25;right:-140px}}@media(max-width:600px){.scope{display:none}}
-.chiffres{gap:40px;margin-top:56px}
-.chiffres li{background:none;border:0;border-radius:0;padding:0}
-.chiffres b{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(2.2rem,4.5vw,3rem);color:#fff;padding-bottom:12px;margin-bottom:12px;border-bottom:2px solid var(--jaune);max-width:170px}
-.chiffres span{color:var(--texte);font-weight:600;font-size:.95rem}
-section{padding:80px 0}
-h2{color:var(--nuit);font-weight:500;font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.01em}
-.sous{color:#5B6782;font-size:1.05rem;margin-bottom:44px}
-a{color:#B07A00}
-.grille{gap:48px}
-.profil{background:none;border:0;border-radius:0;padding:24px 0 0;border-top:2px solid var(--nuit)}
-.profil .ico{box-shadow:none;width:auto;height:auto;margin:0 0 14px;display:block}
-.profil .ico svg{stroke:#C98F00}
-.profil h3,.etapes h3{color:var(--nuit);font-weight:700}
-.profil li::marker{color:#C98F00}
-#methode{background:#F4F6FA}
-.etapes li{border-left:0;border-top:2px solid var(--jaune);padding:20px 0 0}
-.etapes h3::before{color:#C98F00}
-.faq details{background:none;border:0;border-bottom:1px solid #D9DEE8;border-radius:0;margin:0}
-.faq summary{color:var(--nuit);padding:22px 40px 22px 0;font-size:1.05rem}
-.faq summary::after{right:0;color:#C98F00}
-.faq details p{padding:0 0 22px}
-.final{background:var(--nuit);border:0;border-radius:0;color:var(--texte);padding:64px 24px}
-.final h2{color:#fff}
-footer{background:var(--nuit);border-top:0;margin-top:0;color:var(--doux);padding:32px 0 44px}
-footer a{color:var(--jaune)}
-:focus-visible{border-radius:2px}
-header.top,.hero,footer,.final{box-shadow:0 0 0 100vmax var(--nuit);clip-path:inset(0 -100vmax)}
-#methode{box-shadow:0 0 0 100vmax #F4F6FA;clip-path:inset(0 -100vmax)}
-.final{margin-bottom:0}section:has(.final){padding-bottom:0}
-html{background:var(--nuit)}body{overflow-x:hidden}
-@media(max-width:820px){section{padding:56px 0}.grille{gap:32px}.chiffres{gap:28px}}
+:root{--encre:#111;--bleu:#0a4bff;--jaune:#ffb400;--gris:#4a4a4a}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.5 Figtree,system-ui,Arial,sans-serif;color:var(--encre);background:#fff;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--encre);outline-offset:3px}
+.bleu :focus-visible,footer :focus-visible{outline-color:var(--jaune)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--encre);color:#fff;padding:10px 16px;z-index:10}.skip:focus{left:8px}
+.bord{padding-inline:max(5vw,20px)}.dedans{max-width:1240px;margin-inline:auto}
+header .dedans{display:flex;align-items:center;gap:10px 28px;padding-block:18px}
+header a{text-decoration:none}header a:not(.btn):hover{text-decoration:underline}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.4rem;margin-right:auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;background:var(--bleu);color:#fff;font-weight:700;padding:10px 22px;border-radius:99px;text-decoration:none}
+.btn:hover{background:var(--encre)}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.8vw,4.6rem);max-width:940px}h2{font-size:clamp(2.1rem,4.6vw,3.6rem)}h3{font-size:1.6rem;letter-spacing:-.01em}
+p{margin:0}.intro{font-size:clamp(1.05rem,1.6vw,1.2rem);max-width:600px;margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:26px}
+.hero{padding-top:34px}
+.ligne{display:block;width:100%;height:auto;margin-top:-10px;font-family:inherit}
+.ligne path{fill:none;stroke:var(--bleu);stroke-width:26;stroke-linejoin:round}
+.ligne circle{fill:#fff;stroke:var(--encre);stroke-width:8}.ligne .cle{fill:var(--jaune)}
+.ligne text{text-anchor:middle;font-size:19px}.ligne .n{font-size:25px;font-weight:800}
+.ligne .piece{fill:var(--jaune);stroke:#fff;stroke-width:3;offset-path:path("M-40 300H510L690 120H1240");animation:trajet 7s linear infinite}
+@keyframes trajet{from{offset-distance:0}to{offset-distance:100%}}
+.arrets{display:none}
+.jaune{background:var(--jaune)}.trois{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;padding-block:46px 54px}
+.trois p{margin-top:8px}.trois a{display:inline-block;margin-top:10px;padding-block:8px;font-weight:700}
+.bleu{background:var(--bleu);color:#fff}
+.deux{display:flex;flex-wrap:wrap;align-items:center;gap:20px 56px;padding-block:56px}
+.deux>div{flex:1 1 380px}.bleu .btn{background:var(--jaune);color:var(--encre)}.bleu .btn:hover{background:#fff}
+.radar{flex:1 1 440px;max-width:640px;width:100%;height:auto;fill:#fff}
+.radar text{font-size:18px;font-weight:700}.radar .total{font-size:56px;font-weight:800}
+.radar .onde{fill:none;stroke:#fff;stroke-opacity:.4;stroke-width:1.5}.radar .premier,.radar a:hover path{fill:var(--jaune)}
+.liste{padding-block:72px 40px}.liste .tete{max-width:720px;margin-left:auto}
+.defile{overflow-x:auto;margin-top:clamp(-90px,calc(170px - 20vw),24px)}
+.registre{display:block;width:100%;min-width:760px;height:auto;fill:var(--bleu)}
+.registre text{font-size:18px;font-weight:800;fill:var(--encre)}.registre .zone{fill:transparent}.registre a:hover path:not(.zone){fill:var(--jaune)}
+.source{font-size:.95rem;color:var(--gris);margin-top:14px}
+.savoir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 56px;padding-block:64px 80px;border-top:8px solid var(--encre)}
+.faq details{border-bottom:2px solid var(--encre)}
+.faq summary{cursor:pointer;font-weight:700;font-size:1.15rem;padding:18px 44px 18px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:1.6rem;color:var(--bleu)}
+.faq details[open] summary::after{content:"–"}.faq details p{padding:0 0 20px;max-width:680px}
+footer{background:var(--encre);color:#fff;font-size:.95rem;padding-block:36px 44px}footer p+p{margin-top:8px}
+@media(max-width:760px){header .page{display:none}.trois,.savoir{grid-template-columns:minmax(0,1fr)}
+.ligne{display:none}.arrets{display:block;list-style:none;margin:34px 0 0;padding:0 0 40px}
+.arrets li{position:relative;padding:0 0 30px 52px}.arrets li::before{content:"";position:absolute;left:12px;top:14px;bottom:-14px;width:14px;background:var(--bleu)}
+.arrets li:last-child{padding-bottom:0}.arrets li:last-child::before{display:none}
+.arrets li::after{content:"";position:absolute;left:3px;top:0;width:20px;height:20px;border:6px solid var(--encre);border-radius:50%;background:#fff}
+.arrets li.cle::after{background:var(--jaune)}.arrets b{display:block;font-size:1.25rem;font-weight:800}
+.radar{flex-basis:100%}.liste{padding-top:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.piece{display:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="wrap">
-<header class="top">
-  <a class="logo" href="/" aria-label="CrowdRadar, accueil"><img src="/logo.svg" alt="" width="34" height="34"><span>Crowd<em>Radar</em></span></a>
-  <a class="btn small" href="/app/">Ouvrir<span>&nbsp;l'outil</span>&nbsp;<span aria-hidden="true">→</span></a>
-</header>
+<header class="bord"><div class="dedans">
+  <a class="logo" href="/" aria-label="CrowdRadar, accueil"><img src="/logo.svg" alt="" width="34" height="34">CrowdRadar</a>
+  <a class="page" href="#radar">Le radar</a><a class="page" href="#registre">Le registre</a>
+  <a class="btn" href="/app/">Ouvrir l'outil</a>
+</div></header>
 
 <main id="contenu">
 <section class="hero" aria-labelledby="titre">
-<div class="scope" aria-hidden="true"><svg viewBox="0 0 400 400" focusable="false" style="width:100%;height:100%">
-<defs><linearGradient id="bal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5B82E" stop-opacity="0"/><stop offset="1" stop-color="#F5B82E" stop-opacity=".55"/></linearGradient></defs>
-<g fill="none" stroke="#A3B0CB" stroke-opacity=".35"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="140"/><circle cx="200" cy="200" r="90"/><circle cx="200" cy="200" r="40"/><path d="M200 10v380M10 200h380"/></g>
-<g class="bal"><path d="M200 200L200 10A190 190 0 0 1 334.4 65.6Z" fill="url(#bal)"/></g>
-<g fill="#F5B82E"><circle cx="200" cy="200" r="6"/></g>
-</svg><img class="tuile" src="/logos/1.png" alt="" title="ENERFIP · plateforme" style="left:68%;top:30%;animation-delay:0.0s" width="32" height="32"><img class="tuile psp" src="/logos/p1.png" alt="" title="Lemonway · prestataire de paiement" style="left:30%;top:40%;animation-delay:0.5s" width="32" height="32"><img class="tuile" src="/logos/3.png" alt="" title="Crowdrealestate · plateforme" style="left:75%;top:62%;animation-delay:1.0s" width="32" height="32"><img class="tuile psp" src="/logos/p2.png" alt="" title="Mangopay · prestataire de paiement" style="left:40%;top:78%;animation-delay:1.5s" width="32" height="32"><img class="tuile" src="/logos/5.png" alt="" title="Raizers · plateforme" style="left:20%;top:58%;animation-delay:2.0s" width="32" height="32"><img class="tuile psp" src="/logos/p3.png" alt="" title="OPP · prestataire de paiement" style="left:58%;top:16%;animation-delay:2.5s" width="32" height="32"><img class="tuile" src="/logos/8.png" alt="" title="Profitus · plateforme" style="left:86%;top:44%;animation-delay:3.0s" width="32" height="32"><img class="tuile psp" src="/logos/p4.png" alt="" title="Mipise · prestataire de paiement" style="left:55%;top:86%;animation-delay:3.5s" width="32" height="32"><img class="tuile" src="/logos/2.png" alt="" title="Homunity · plateforme" style="left:36%;top:22%;animation-delay:4.0s" width="32" height="32"><img class="tuile psp" src="/logos/p5.png" alt="" title="secupay · prestataire de paiement" style="left:80%;top:80%;animation-delay:4.5s" width="32" height="32"></div><p class="mention">Logos de marques tierces · aucun partenariat ni affiliation</p>
-  
-  
-  <h1 id="titre">Les <span>plateformes de crowdfunding agréées</span> en Europe, sur un seul écran.</h1>
-  <p class="lead">Leur prestataire de paiement, leurs volumes et les projets qui cherchent un financement, dans 23 pays de l'UE. Choisissez votre profil : CrowdRadar vous montre ce qui compte pour vous.</p>
-  <div class="cta">
-    <a class="btn" href="/app/">Accéder gratuitement <span aria-hidden="true">&nbsp;→</span></a>
-    <a class="btn sec" href="#profils">Pour qui ?</a>
-  </div>
-  <p class="note">Gratuit, sans publicité ni revente de données · source : registre ESMA</p>
-  <ul class="chiffres" aria-label="CrowdRadar en chiffres">
-    <li><b>242</b><span>plateformes agréées ECSP</span></li>
-    <li><b>23</b><span>pays de l'UE</span></li>
-    <li><b>23</b><span>langues disponibles</span></li>
-    <li><b>1×/sem.</b><span>mise à jour des données</span></li>
-  </ul>
+  <div class="bord"><div class="dedans">
+    <h1 id="titre">Qui garde l'argent entre l'investisseur et le projet ?</h1>
+    <p class="intro">CrowdRadar répertorie les <!--total-->242<!--/total--> plateformes de crowdfunding agréées en Europe et indique leur prestataire de paiement quand une source publique le prouve.</p>
+    <div class="cta"><a class="btn" href="/app/">Accéder gratuitement</a><span>Sans publicité ni revente de données</span></div>
+    <ol class="arrets"><li><b>Investisseur</b>Il choisit un projet</li><li><b>Plateforme agréée</b>Elle présente le projet</li><li class="cle"><b>Prestataire de paiement</b>Il garde l'argent</li><li><b>Projet financé</b>Il reçoit les fonds</li></ol>
+  </div></div>
+  <svg class="ligne" viewBox="0 0 1200 430" role="img" aria-label="Trajet de l'argent : investisseur, plateforme agréée, prestataire de paiement, projet financé">
+    <path d="M-40 300H510L690 120H1240"/><circle class="piece" r="9"/>
+    <circle cx="140" cy="300" r="22"/><circle cx="430" cy="300" r="22"/><circle class="cle" cx="815" cy="120" r="34"/><circle cx="1075" cy="120" r="22"/>
+    <text class="n" x="140" y="376">Investisseur</text><text x="140" y="406">Il choisit un projet</text>
+    <text class="n" x="430" y="376">Plateforme agréée</text><text x="430" y="406">Elle présente le projet</text>
+    <text class="n" x="815" y="196">Prestataire de paiement</text><text x="815" y="226">Il garde l'argent</text>
+    <text class="n" x="1075" y="196">Projet financé</text><text x="1075" y="226">Il reçoit les fonds</text>
+  </svg>
 </section>
 
-<section id="profils" aria-labelledby="t-profils">
-  <h2 id="t-profils">Trois parcours, un seul radar</h2>
-  <p class="sous">Choisissez votre point de vue : l'interface s'adapte à votre métier.</p>
-  <div class="grille">
-    <article class="profil"><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-      <h3>Financer mon projet</h3>
-      <p>Porteurs de projet : trouvez les plateformes agréées adaptées à votre secteur, votre pays et votre taille.</p>
-      <ul><li>Plateformes classées selon votre projet</li><li>Volumes par plateforme</li><li>Fiche projet visible par les plateformes</li></ul></article>
-    <article class="profil"><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1"/></svg></div>
-      <h3>Piloter ma plateforme</h3>
-      <p>Plateformes de crowdfunding : situez-vous face au marché et repérez les projets à financer.</p>
-      <ul><li>Comparaison par secteur et par pays</li><li>Projets à financer, chaque semaine</li><li>Vos chiffres clés, déclarés par vous</li></ul></article>
-    <article class="profil"><div class="ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/></svg></div>
-      <h3>Équiper les plateformes</h3>
-      <p>Prestataires de paiement : identifiez les plateformes et leur prestataire actuel, à partir de sources publiques.</p>
-      <ul><li>Prestataire de chaque plateforme</li><li>Secteurs et pays couverts</li><li>Plateformes proches de vos clients</li></ul></article>
-  </div>
-</section>
+<section class="jaune bord" aria-label="Pour qui"><div class="dedans trois">
+  <div><h3>Je cherche un financement</h3><p>Les plateformes agréées adaptées à votre secteur, votre pays et votre montant.</p><a href="/app/">Trouver une plateforme</a></div>
+  <div><h3>Je dirige une plateforme</h3><p>Votre position face au marché, visible par votre équipe seulement.</p><a href="/app/">Voir ma position</a></div>
+  <div><h3>Je vends du paiement</h3><p>Les prestataires déjà identifiés, avec la source qui le prouve.</p><a href="/app/">Voir qui équipe qui</a></div>
+</div></section>
 
-<section id="methode" aria-labelledby="t-methode">
-  <h2 id="t-methode">Comment ça marche</h2>
-  <p class="sous">Des données publiques, sourcées, rafraîchies chaque semaine.</p>
-  <ol class="etapes grille">
-    <li><h3>Le registre officiel</h3><p>La liste des plateformes vient du registre public de l'ESMA des prestataires agréés au titre du règlement ECSP.</p></li>
-    <li><h3>Des sources publiques</h3><p>Prestataire de paiement, volumes et projets sont relevés sur des sources publiques, avec leur date et leur lien.</p></li>
-    <li><h3>Votre vue</h3><p>Choisissez votre profil et votre langue parmi 23 : l'outil filtre et compare pour vous.</p></li>
-  </ol>
-</section>
+<section class="bleu bord" id="radar" aria-labelledby="t-radar"><div class="dedans deux">
+  <div><h2 id="t-radar">Le crowdfunding agréé d'Europe, pays par pays</h2>
+  <p class="intro">Chaque rayon est un pays, sa longueur le nombre de plateformes autorisées. Touchez un pays pour voir sa liste.</p>
+  <div class="cta"><a class="btn" href="/plateformes/">Voir les <!--nbpays-->23<!--/nbpays--> pays</a></div></div>
+  <!--radar--><svg class="radar" viewBox="20 14 620 620" role="group" aria-label="Radar des plateformes agréées par pays"><circle class="onde" cx="330" cy="330" r="150"/><circle class="onde" cx="330" cy="330" r="212"/><circle class="onde" cx="330" cy="330" r="274"/><a href="/pays/france/" aria-label="France : 62"><title>France : 62</title><path class=premier d="M332.2 242.0L337.0 50.1A280.0 280.0 0 0 1 398.8 58.6L351.6 244.7A88 88 0 0 0 332.2 242.0Z"/><text x="370.6" y="40.8" text-anchor="middle">FR 62</text></a><a href="/pays/italie/" aria-label="Italie : 36"><title>Italie : 36</title><path d="M355.9 245.9L388.6 139.3A199.5 199.5 0 0 1 429.4 157.0L373.8 253.7A88 88 0 0 0 355.9 245.9Z"/><text x="422.2" y="123.7" text-anchor="middle">IT 36</text></a><a href="/pays/espagne/" aria-label="Espagne : 28"><title>Espagne : 28</title><path d="M377.6 256.0L424.5 183.0A174.7 174.7 0 0 1 454.7 207.6L392.8 268.3A88 88 0 0 0 377.6 256.0Z"/><text x="460.5" y="175.7" text-anchor="middle">ES 28</text></a><a href="/pays/pays-bas/" aria-label="Pays-Bas : 20"><title>Pays-Bas : 20</title><path d="M395.8 271.6L442.1 230.4A149.9 149.9 0 0 1 461.4 257.7L407.1 287.6A88 88 0 0 0 395.8 271.6Z"/><text x="478.6" y="231.1" text-anchor="middle">NL 20</text></a><a href="/pays/lituanie/" aria-label="Lituanie : 17"><title>Lituanie : 17</title><path d="M409.1 291.5L456.5 268.4A140.6 140.6 0 0 1 466.9 298.0L415.7 309.9A88 88 0 0 0 409.1 291.5Z"/><text x="492.7" y="278.2" text-anchor="middle">LT 17</text></a><a href="/pays/belgique/" aria-label="Belgique : 10"><title>Belgique : 10</title><path d="M416.6 314.3L447.0 308.7A119.0 119.0 0 0 1 448.9 335.1L417.9 333.8A88 88 0 0 0 416.6 314.3Z"/><text x="466.6" y="326.7" text-anchor="middle">BE</text></a><a href="/pays/roumanie/" aria-label="Roumanie : 8"><title>Roumanie : 8</title><path d="M417.6 338.2L442.3 340.5A112.8 112.8 0 0 1 437.2 365.1L413.6 357.4A88 88 0 0 0 417.6 338.2Z"/><text x="458.0" y="362.6" text-anchor="middle">RO</text></a><a href="/pays/irlande/" aria-label="Irlande : 7"><title>Irlande : 7</title><path d="M412.2 361.5L432.4 369.3A109.7 109.7 0 0 1 421.2 391.0L403.1 378.9A88 88 0 0 0 412.2 361.5Z"/><text x="443.4" y="394.7" text-anchor="middle">IE</text></a><a href="/pays/lettonie/" aria-label="Lettonie : 7"><title>Lettonie : 7</title><path d="M400.6 382.5L418.0 395.5A109.7 109.7 0 0 1 401.3 413.3L387.2 396.9A88 88 0 0 0 400.6 382.5Z"/><text x="423.3" y="423.1" text-anchor="middle">LV</text></a><a href="/pays/tchequie/" aria-label="Tchéquie : 7"><title>Tchéquie : 7</title><path d="M383.8 399.6L397.1 416.8A109.7 109.7 0 0 1 376.2 429.5L367.1 409.8A88 88 0 0 0 383.8 399.6Z"/><text x="396.3" y="445.1" text-anchor="middle">CZ</text></a><a href="/pays/bulgarie/" aria-label="Bulgarie : 6"><title>Bulgarie : 6</title><path d="M363.0 411.6L370.0 428.8A106.6 106.6 0 0 1 347.1 435.2L344.2 416.9A88 88 0 0 0 363.0 411.6Z"/><text x="363.6" y="456.0" text-anchor="middle">BG</text></a><a href="/pays/slovaquie/" aria-label="Slovaquie : 6"><title>Slovaquie : 6</title><path d="M339.8 417.5L341.9 435.9A106.6 106.6 0 0 1 318.1 435.9L320.2 417.5A88 88 0 0 0 339.8 417.5Z"/><text x="330.0" y="460.6" text-anchor="middle">SK</text></a><a href="/pays/portugal/" aria-label="Portugal : 5"><title>Portugal : 5</title><path d="M315.8 416.9L313.4 432.1A103.5 103.5 0 0 1 291.2 425.9L297.0 411.6A88 88 0 0 0 315.8 416.9Z"/><text x="297.2" y="453.0" text-anchor="middle">PT</text></a><a href="/pays/suede/" aria-label="Suède : 5"><title>Suède : 5</title><path d="M292.9 409.8L286.4 423.9A103.5 103.5 0 0 1 266.7 411.9L276.2 399.6A88 88 0 0 0 292.9 409.8Z"/><text x="266.9" y="439.8" text-anchor="middle">SE</text></a><a href="/pays/pologne/" aria-label="Pologne : 4"><title>Pologne : 4</title><path d="M272.8 396.9L264.7 406.3A100.4 100.4 0 0 1 249.5 389.9L259.4 382.5A88 88 0 0 0 272.8 396.9Z"/><text x="243.5" y="416.8" text-anchor="middle">PL</text></a><a href="/pays/allemagne/" aria-label="Allemagne : 2"><title>Allemagne : 2</title><path d="M256.9 378.9L251.7 382.4A94.2 94.2 0 0 1 242.1 363.8L247.8 361.5A88 88 0 0 0 256.9 378.9Z"/><text x="230.4" y="387.6" text-anchor="middle">DE</text></a><a href="/pays/autriche/" aria-label="Autriche : 2"><title>Autriche : 2</title><path d="M246.4 357.4L240.5 359.3A94.2 94.2 0 0 1 236.2 338.8L242.4 338.2A88 88 0 0 0 246.4 357.4Z"/><text x="220.2" y="358.8" text-anchor="middle">AT</text></a><a href="/pays/chypre/" aria-label="Chypre : 2"><title>Chypre : 2</title><path d="M242.1 333.8L235.9 334.1A94.2 94.2 0 0 1 237.3 313.1L243.4 314.3A88 88 0 0 0 242.1 333.8Z"/><text x="218.1" y="328.3" text-anchor="middle">CY</text></a><a href="/pays/danemark/" aria-label="Danemark : 2"><title>Danemark : 2</title><path d="M244.3 309.9L238.3 308.5A94.2 94.2 0 0 1 245.3 288.8L250.9 291.5A88 88 0 0 0 244.3 309.9Z"/><text x="224.3" y="298.4" text-anchor="middle">DK</text></a><a href="/pays/grece/" aria-label="Grèce : 2"><title>Grèce : 2</title><path d="M252.9 287.6L247.5 284.6A94.2 94.2 0 0 1 259.6 267.4L264.2 271.6A88 88 0 0 0 252.9 287.6Z"/><text x="238.3" y="271.3" text-anchor="middle">GR</text></a><a href="/pays/malte/" aria-label="Malte : 2"><title>Malte : 2</title><path d="M267.2 268.3L262.8 264.0A94.2 94.2 0 0 1 279.1 250.8L282.4 256.0A88 88 0 0 0 267.2 268.3Z"/><text x="259.2" y="249.0" text-anchor="middle">MT</text></a><a href="/pays/estonie/" aria-label="Estonie : 1"><title>Estonie : 1</title><path d="M286.2 253.7L284.6 251.0A91.1 91.1 0 0 1 303.2 242.9L304.1 245.9A88 88 0 0 0 286.2 253.7Z"/><text x="286.5" y="235.9" text-anchor="middle">EE</text></a><a href="/pays/finlande/" aria-label="Finlande : 1"><title>Finlande : 1</title><path d="M308.4 244.7L307.6 241.7A91.1 91.1 0 0 1 327.7 238.9L327.8 242.0A88 88 0 0 0 308.4 244.7Z"/><text x="315.1" y="227.9" text-anchor="middle">FI</text></a><text class="total" x="330" y="340" text-anchor="middle">242</text><text x="330" y="366" text-anchor="middle">plateformes</text></svg><!--/radar-->
+</div></section>
 
-<section id="faq" class="faq" aria-labelledby="t-faq">
-  <h2 id="t-faq">Questions fréquentes</h2>
-  <p class="sous">L'essentiel en cinq réponses.</p>
+<section class="bord" id="registre" aria-labelledby="t-registre"><div class="dedans liste">
+  <div class="tete"><h2 id="t-registre"><!--total-->242<!--/total--> plateformes agréées, comptées une par une</h2>
+  <p class="intro">Un carré, une plateforme. Pour chacune : son pays, sa date d'agrément et son prestataire de paiement quand il est connu.</p></div>
+  <div class="defile" tabindex="0" role="region" aria-label="Plateformes par pays"><!--registre--><svg class="registre" viewBox="0 0 1278 370" role="group" aria-label="Plateformes agréées par pays"><a href="/pays/france/" aria-label="France : 62"><title>France : 62</title><path class="zone" d="M-4 0h54v370h-54z"/><path d="M0 328h14v14h-14zM16 328h14v14h-14zM32 328h14v14h-14zM0 312h14v14h-14zM16 312h14v14h-14zM32 312h14v14h-14zM0 296h14v14h-14zM16 296h14v14h-14zM32 296h14v14h-14zM0 280h14v14h-14zM16 280h14v14h-14zM32 280h14v14h-14zM0 264h14v14h-14zM16 264h14v14h-14zM32 264h14v14h-14zM0 248h14v14h-14zM16 248h14v14h-14zM32 248h14v14h-14zM0 232h14v14h-14zM16 232h14v14h-14zM32 232h14v14h-14zM0 216h14v14h-14zM16 216h14v14h-14zM32 216h14v14h-14zM0 200h14v14h-14zM16 200h14v14h-14zM32 200h14v14h-14zM0 184h14v14h-14zM16 184h14v14h-14zM32 184h14v14h-14zM0 168h14v14h-14zM16 168h14v14h-14zM32 168h14v14h-14zM0 152h14v14h-14zM16 152h14v14h-14zM32 152h14v14h-14zM0 136h14v14h-14zM16 136h14v14h-14zM32 136h14v14h-14zM0 120h14v14h-14zM16 120h14v14h-14zM32 120h14v14h-14zM0 104h14v14h-14zM16 104h14v14h-14zM32 104h14v14h-14zM0 88h14v14h-14zM16 88h14v14h-14zM32 88h14v14h-14zM0 72h14v14h-14zM16 72h14v14h-14zM32 72h14v14h-14zM0 56h14v14h-14zM16 56h14v14h-14zM32 56h14v14h-14zM0 40h14v14h-14zM16 40h14v14h-14zM32 40h14v14h-14zM0 24h14v14h-14zM16 24h14v14h-14zM32 24h14v14h-14zM0 8h14v14h-14zM16 8h14v14h-14z"/><text x="23" y="364" text-anchor="middle">FR</text></a><a href="/pays/italie/" aria-label="Italie : 36"><title>Italie : 36</title><path class="zone" d="M52 0h54v370h-54z"/><path d="M56 328h14v14h-14zM72 328h14v14h-14zM88 328h14v14h-14zM56 312h14v14h-14zM72 312h14v14h-14zM88 312h14v14h-14zM56 296h14v14h-14zM72 296h14v14h-14zM88 296h14v14h-14zM56 280h14v14h-14zM72 280h14v14h-14zM88 280h14v14h-14zM56 264h14v14h-14zM72 264h14v14h-14zM88 264h14v14h-14zM56 248h14v14h-14zM72 248h14v14h-14zM88 248h14v14h-14zM56 232h14v14h-14zM72 232h14v14h-14zM88 232h14v14h-14zM56 216h14v14h-14zM72 216h14v14h-14zM88 216h14v14h-14zM56 200h14v14h-14zM72 200h14v14h-14zM88 200h14v14h-14zM56 184h14v14h-14zM72 184h14v14h-14zM88 184h14v14h-14zM56 168h14v14h-14zM72 168h14v14h-14zM88 168h14v14h-14zM56 152h14v14h-14zM72 152h14v14h-14zM88 152h14v14h-14z"/><text x="79" y="364" text-anchor="middle">IT</text></a><a href="/pays/espagne/" aria-label="Espagne : 28"><title>Espagne : 28</title><path class="zone" d="M108 0h54v370h-54z"/><path d="M112 328h14v14h-14zM128 328h14v14h-14zM144 328h14v14h-14zM112 312h14v14h-14zM128 312h14v14h-14zM144 312h14v14h-14zM112 296h14v14h-14zM128 296h14v14h-14zM144 296h14v14h-14zM112 280h14v14h-14zM128 280h14v14h-14zM144 280h14v14h-14zM112 264h14v14h-14zM128 264h14v14h-14zM144 264h14v14h-14zM112 248h14v14h-14zM128 248h14v14h-14zM144 248h14v14h-14zM112 232h14v14h-14zM128 232h14v14h-14zM144 232h14v14h-14zM112 216h14v14h-14zM128 216h14v14h-14zM144 216h14v14h-14zM112 200h14v14h-14zM128 200h14v14h-14zM144 200h14v14h-14zM112 184h14v14h-14z"/><text x="135" y="364" text-anchor="middle">ES</text></a><a href="/pays/pays-bas/" aria-label="Pays-Bas : 20"><title>Pays-Bas : 20</title><path class="zone" d="M164 0h54v370h-54z"/><path d="M168 328h14v14h-14zM184 328h14v14h-14zM200 328h14v14h-14zM168 312h14v14h-14zM184 312h14v14h-14zM200 312h14v14h-14zM168 296h14v14h-14zM184 296h14v14h-14zM200 296h14v14h-14zM168 280h14v14h-14zM184 280h14v14h-14zM200 280h14v14h-14zM168 264h14v14h-14zM184 264h14v14h-14zM200 264h14v14h-14zM168 248h14v14h-14zM184 248h14v14h-14zM200 248h14v14h-14zM168 232h14v14h-14zM184 232h14v14h-14z"/><text x="191" y="364" text-anchor="middle">NL</text></a><a href="/pays/lituanie/" aria-label="Lituanie : 17"><title>Lituanie : 17</title><path class="zone" d="M220 0h54v370h-54z"/><path d="M224 328h14v14h-14zM240 328h14v14h-14zM256 328h14v14h-14zM224 312h14v14h-14zM240 312h14v14h-14zM256 312h14v14h-14zM224 296h14v14h-14zM240 296h14v14h-14zM256 296h14v14h-14zM224 280h14v14h-14zM240 280h14v14h-14zM256 280h14v14h-14zM224 264h14v14h-14zM240 264h14v14h-14zM256 264h14v14h-14zM224 248h14v14h-14zM240 248h14v14h-14z"/><text x="247" y="364" text-anchor="middle">LT</text></a><a href="/pays/belgique/" aria-label="Belgique : 10"><title>Belgique : 10</title><path class="zone" d="M276 0h54v370h-54z"/><path d="M280 328h14v14h-14zM296 328h14v14h-14zM312 328h14v14h-14zM280 312h14v14h-14zM296 312h14v14h-14zM312 312h14v14h-14zM280 296h14v14h-14zM296 296h14v14h-14zM312 296h14v14h-14zM280 280h14v14h-14z"/><text x="303" y="364" text-anchor="middle">BE</text></a><a href="/pays/roumanie/" aria-label="Roumanie : 8"><title>Roumanie : 8</title><path class="zone" d="M332 0h54v370h-54z"/><path d="M336 328h14v14h-14zM352 328h14v14h-14zM368 328h14v14h-14zM336 312h14v14h-14zM352 312h14v14h-14zM368 312h14v14h-14zM336 296h14v14h-14zM352 296h14v14h-14z"/><text x="359" y="364" text-anchor="middle">RO</text></a><a href="/pays/irlande/" aria-label="Irlande : 7"><title>Irlande : 7</title><path class="zone" d="M388 0h54v370h-54z"/><path d="M392 328h14v14h-14zM408 328h14v14h-14zM424 328h14v14h-14zM392 312h14v14h-14zM408 312h14v14h-14zM424 312h14v14h-14zM392 296h14v14h-14z"/><text x="415" y="364" text-anchor="middle">IE</text></a><a href="/pays/lettonie/" aria-label="Lettonie : 7"><title>Lettonie : 7</title><path class="zone" d="M444 0h54v370h-54z"/><path d="M448 328h14v14h-14zM464 328h14v14h-14zM480 328h14v14h-14zM448 312h14v14h-14zM464 312h14v14h-14zM480 312h14v14h-14zM448 296h14v14h-14z"/><text x="471" y="364" text-anchor="middle">LV</text></a><a href="/pays/tchequie/" aria-label="Tchéquie : 7"><title>Tchéquie : 7</title><path class="zone" d="M500 0h54v370h-54z"/><path d="M504 328h14v14h-14zM520 328h14v14h-14zM536 328h14v14h-14zM504 312h14v14h-14zM520 312h14v14h-14zM536 312h14v14h-14zM504 296h14v14h-14z"/><text x="527" y="364" text-anchor="middle">CZ</text></a><a href="/pays/bulgarie/" aria-label="Bulgarie : 6"><title>Bulgarie : 6</title><path class="zone" d="M556 0h54v370h-54z"/><path d="M560 328h14v14h-14zM576 328h14v14h-14zM592 328h14v14h-14zM560 312h14v14h-14zM576 312h14v14h-14zM592 312h14v14h-14z"/><text x="583" y="364" text-anchor="middle">BG</text></a><a href="/pays/slovaquie/" aria-label="Slovaquie : 6"><title>Slovaquie : 6</title><path class="zone" d="M612 0h54v370h-54z"/><path d="M616 328h14v14h-14zM632 328h14v14h-14zM648 328h14v14h-14zM616 312h14v14h-14zM632 312h14v14h-14zM648 312h14v14h-14z"/><text x="639" y="364" text-anchor="middle">SK</text></a><a href="/pays/portugal/" aria-label="Portugal : 5"><title>Portugal : 5</title><path class="zone" d="M668 0h54v370h-54z"/><path d="M672 328h14v14h-14zM688 328h14v14h-14zM704 328h14v14h-14zM672 312h14v14h-14zM688 312h14v14h-14z"/><text x="695" y="364" text-anchor="middle">PT</text></a><a href="/pays/suede/" aria-label="Suède : 5"><title>Suède : 5</title><path class="zone" d="M724 0h54v370h-54z"/><path d="M728 328h14v14h-14zM744 328h14v14h-14zM760 328h14v14h-14zM728 312h14v14h-14zM744 312h14v14h-14z"/><text x="751" y="364" text-anchor="middle">SE</text></a><a href="/pays/pologne/" aria-label="Pologne : 4"><title>Pologne : 4</title><path class="zone" d="M780 0h54v370h-54z"/><path d="M784 328h14v14h-14zM800 328h14v14h-14zM816 328h14v14h-14zM784 312h14v14h-14z"/><text x="807" y="364" text-anchor="middle">PL</text></a><a href="/pays/allemagne/" aria-label="Allemagne : 2"><title>Allemagne : 2</title><path class="zone" d="M836 0h54v370h-54z"/><path d="M840 328h14v14h-14zM856 328h14v14h-14z"/><text x="863" y="364" text-anchor="middle">DE</text></a><a href="/pays/autriche/" aria-label="Autriche : 2"><title>Autriche : 2</title><path class="zone" d="M892 0h54v370h-54z"/><path d="M896 328h14v14h-14zM912 328h14v14h-14z"/><text x="919" y="364" text-anchor="middle">AT</text></a><a href="/pays/chypre/" aria-label="Chypre : 2"><title>Chypre : 2</title><path class="zone" d="M948 0h54v370h-54z"/><path d="M952 328h14v14h-14zM968 328h14v14h-14z"/><text x="975" y="364" text-anchor="middle">CY</text></a><a href="/pays/danemark/" aria-label="Danemark : 2"><title>Danemark : 2</title><path class="zone" d="M1004 0h54v370h-54z"/><path d="M1008 328h14v14h-14zM1024 328h14v14h-14z"/><text x="1031" y="364" text-anchor="middle">DK</text></a><a href="/pays/grece/" aria-label="Grèce : 2"><title>Grèce : 2</title><path class="zone" d="M1060 0h54v370h-54z"/><path d="M1064 328h14v14h-14zM1080 328h14v14h-14z"/><text x="1087" y="364" text-anchor="middle">GR</text></a><a href="/pays/malte/" aria-label="Malte : 2"><title>Malte : 2</title><path class="zone" d="M1116 0h54v370h-54z"/><path d="M1120 328h14v14h-14zM1136 328h14v14h-14z"/><text x="1143" y="364" text-anchor="middle">MT</text></a><a href="/pays/estonie/" aria-label="Estonie : 1"><title>Estonie : 1</title><path class="zone" d="M1172 0h54v370h-54z"/><path d="M1176 328h14v14h-14z"/><text x="1199" y="364" text-anchor="middle">EE</text></a><a href="/pays/finlande/" aria-label="Finlande : 1"><title>Finlande : 1</title><path class="zone" d="M1228 0h54v370h-54z"/><path d="M1232 328h14v14h-14z"/><text x="1255" y="364" text-anchor="middle">FI</text></a></svg><!--/registre--></div>
+  <p class="source">Source : registre de l'ESMA. <!--trois-->France 62, Italie 36, Espagne 28<!--/trois-->. <a href="/plateformes/">La liste complète, de A à Z</a></p>
+</div></section>
+
+<section class="bord" id="faq" aria-labelledby="t-faq"><div class="dedans savoir">
+  <h2 id="t-faq">Bon à savoir</h2>
+  <div class="faq">
   <details><summary>CrowdRadar est-il gratuit ?</summary><p>Oui. CrowdRadar est un outil gratuit et indépendant, accessible depuis un navigateur, sans installation.</p></details>
   <details><summary>D'où viennent les données ?</summary><p>La liste des plateformes provient du registre public de l'ESMA des prestataires agréés au titre du règlement européen ECSP. Les volumes et les projets sont relevés sur des sources publiques, avec leur date et leur lien.</p></details>
   <details><summary>À quelle fréquence les données sont-elles mises à jour ?</summary><p>Les données sont rafraîchies chaque semaine.</p></details>
-  <details><summary>Quels pays et quelles langues sont couverts ?</summary><p>Au 21 décembre 2026, CrowdRadar couvre les 242 plateformes dont l'agrément ECSP est actif, réparties dans 23 pays de l'Union européenne, et l'interface est disponible en 23 langues.</p></details>
+  <details><summary>Quels pays et quelles langues sont couverts ?</summary><p>Au 21 décembre 2026, CrowdRadar couvre les 242 plateformes dont l'agrément ECSP est actif, réparties dans 23 pays de l'Union européenne, et l'interface est disponible en 24 langues.</p></details>
   <details><summary>CrowdRadar est-il lié à une plateforme ou à un prestataire de paiement ?</summary><p>Non. CrowdRadar est un projet indépendant, sans lien commercial avec les plateformes ni avec les prestataires de paiement présentés. Il ne constitue pas un conseil en investissement.</p></details>
-</section>
-
-<section aria-labelledby="t-final">
-  <div class="final">
-    <h2 id="t-final">Prêt à voir le marché d'un coup d'œil ?</h2>
-    <p class="sous">Gratuit · 23 langues · données mises à jour chaque semaine</p>
-    <a class="btn" href="/app/">Ouvrir CrowdRadar <span aria-hidden="true">&nbsp;→</span></a>
   </div>
-</section>
+</div></section>
 </main>
 
-<footer>
+<footer class="bord"><div class="dedans">
   <p>© CrowdRadar · Projet indépendant, données publiques ESMA.</p>
   <p><a href="/plateformes/">Liste des plateformes agréées, par pays</a> · <a href="mailto:contact@crowdradar.fr?subject=Erreur%20sur%20CrowdRadar">Signaler une erreur</a> · <a href="mailto:contact@crowdradar.fr">contact@crowdradar.fr</a></p>
-  <p>Informations fournies à titre indicatif, sans conseil en investissement.</p>
-<p class="marques">Les logos et marques affichés appartiennent à leurs propriétaires respectifs et servent uniquement à identifier les plateformes et prestataires référencés dans le registre public. Aucun partenariat, parrainage ni affiliation.</p>
-</footer>
-</div>
+  <p>Informations fournies à titre indicatif, sans conseil en investissement. Aucun partenariat avec les plateformes et prestataires cités.</p>
+</div></footer>
 <script data-goatcounter="https://crowdradar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
