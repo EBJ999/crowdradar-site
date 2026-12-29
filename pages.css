@@ -1,4 +1,4 @@
-:root{--nuit:#111;--bleu:#0a4bff;--jaune:#ffb400;--texte:#111;--doux:#4a4a4a;--filet:#d4d4d4}
+:root{--nuit:#111;--bleu:#2f4b8f;--jaune:#f6c453;--texte:#111;--doux:#4a4a4a;--filet:#d4d4d4}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;font:400 1rem/1.6 Figtree,system-ui,Arial,sans-serif;color:var(--texte);background:#fff}
