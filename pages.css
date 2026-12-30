@@ -64,3 +64,8 @@ h2{margin-top:44px}
 .fiche tbody th,.fiche td{padding:0;border:0}
 .fiche tbody th{font-size:.88rem}
 }
+
+/* formulaire « Signaler une erreur » : le cadre de Streamlit déborde pour cacher sa bordure et son pied */
+.cadre{position:relative;max-width:680px;height:420px;overflow:hidden;margin-top:28px}
+.cadre iframe{position:absolute;top:-8px;left:-8px;width:calc(100% + 16px);height:520px;border:0;opacity:0;transition:opacity .4s}
+.cadre iframe.pret{opacity:1}

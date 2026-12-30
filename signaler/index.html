@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signaler une erreur | CrowdRadar</title>
+<meta name="description" content="Signaler une erreur sur CrowdRadar.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.crowdradar.fr/signaler/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CrowdRadar">
+<meta property="og:title" content="Signaler une erreur | CrowdRadar">
+<meta property="og:description" content="Signaler une erreur sur CrowdRadar.">
+<meta property="og:url" content="https://www.crowdradar.fr/signaler/">
+<meta property="og:image" content="https://www.crowdradar.fr/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.crowdradar.fr/"}, {"@type": "ListItem", "position": 2, "name": "Signaler une erreur", "item": "https://www.crowdradar.fr/signaler/"}]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/">CrowdRadar</a><a class="btn" href="/app/">Ouvrir l'outil →</a></div></header>
+<main class="wrap">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › Signaler une erreur</nav>
+<h1>Signaler une erreur</h1>
+<p class=lead>Un chiffre faux, une plateforme manquante, un lien cassé ? Dites-le-nous ici.</p>
+<div class=cadre><p class=note id=attente role=status>Le formulaire se charge, quelques secondes…</p>
+<iframe id=formulaire title="Formulaire : signaler une erreur"></iframe></div>
+<script>
+var f=document.getElementById("formulaire"),p=new URLSearchParams(location.search).get("page")||"/";
+f.addEventListener("load",function(){setTimeout(function(){f.classList.add("pret");document.getElementById("attente").hidden=true},4000)});
+f.src="https://crowdradar.streamlit.app/?embed=true&site=1&signaler="+encodeURIComponent(p.slice(0,200));
+</script>
+</main>
+<footer><div class="wrap">
+<p>© CrowdRadar · Projet indépendant, sans lien commercial avec les plateformes ni les prestataires cités.</p>
+<p>Informations fournies à titre indicatif, sans conseil en investissement. Vérifiez toujours l'agrément dans le registre de l'ESMA.</p>
+<p><a href="/plateformes/">Toutes les plateformes</a> · <a href="/signaler/?page=/signaler/">Signaler une erreur</a> · <a href="mailto:contact@crowdradar.fr">contact@crowdradar.fr</a></p>
+</div></footer>
+<script data-goatcounter="https://crowdradar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
